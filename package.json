@@ -1,0 +1,8 @@
+{
+  "name": "adobosaas-vercel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AdoboSaas listo para Vercel: web estática en /public y una función serverless (api/) que ejecuta los microservicios.",
+  "engines": { "node": "22.x" },
+  "dependencies": { "pg": "^8.13.0" }
+}
